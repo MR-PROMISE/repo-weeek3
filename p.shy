@@ -1,0 +1,18 @@
+#!/bin/bash
+
+LOG_FILE="classwork_function.log"
+
+# FUNCTION;  DISPLAY HEADER
+PRINT_HEADER() {
+  echo "================================="
+  echo "   FAILED LOGINS REPORT          "
+  echo "================================="
+}
+
+# display failed password
+
+failed_login_appt() {
+  echo ""
+  echo "=== F L A ==="
+  grep "Failed password" "$LOG_FILE"
+}
